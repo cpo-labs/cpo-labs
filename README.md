@@ -1,3 +1,7 @@
 <a href="https://labs.appsales-consulting.de/salt/en/">
-  <img alt="CPO Labs. I build the tools I wish existed and repair the ones others gave up on. Munich. Open source here, opinions on my blog Better Call Salt." src="./assets/banner.png" width="1200">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+    <img alt="CPO Labs. I repair AI that doesn't work. Read my blog: Better Call Salt." src="./assets/banner-light.png" width="1200">
+  </picture>
 </a>
